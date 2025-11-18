@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f0;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: #ffb6c1;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.nav-buttons .btn,
+.btn {
+    background-color: #000;
+    color: #ffb6c1;
+    padding: 12px 25px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.nav-buttons .btn:hover,
+.btn:hover {
+    background-color: #ff69b4;
+    color: #fff;
+}
+
+/* Form styles */
+.login-form, .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.login-form input,
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ffb6c1;
+    outline: none;
+}
+
+.login-form input:focus,
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff69b4;
+}
+
+.login-form button,
+.contact-form button {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background-color: #000;
+    color: #ffb6c1;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-form button:hover,
+.contact-form button:hover {
+    background-color: #ff69b4;
+    color: #fff;
+}
